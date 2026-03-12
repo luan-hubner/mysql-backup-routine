@@ -1,0 +1,11 @@
+# just in case xD
+.my.cnf
+*.log
+backups/
+
+.DS_Store
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
